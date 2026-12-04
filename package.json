@@ -1,0 +1,27 @@
+
+{
+  "name": "aramgpt-app",
+  "version": "1.0.0",
+  "description": "An app for AramGPT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/The-AramGPT-Foundation/AramGPT-App.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/The-AramGPT-Foundation/AramGPT-App/issues"
+  },
+  "homepage": "https://github.com/The-AramGPT-Foundation/AramGPT-App#readme",
+  "devDependencies": {
+    "electron": "^45.6.1"
+  }
+}
+
