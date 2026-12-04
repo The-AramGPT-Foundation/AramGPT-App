@@ -6,7 +6,8 @@
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:linux": "electron-builder --linux AppImage",
+    "build:windows": "electron-builder --win"
   },
   "repository": {
     "type": "git",
@@ -21,7 +22,26 @@
   },
   "homepage": "https://github.com/The-AramGPT-Foundation/AramGPT-App#readme",
   "devDependencies": {
-    "electron": "^45.6.1"
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  },
+  "build": {
+    "appId": "com.thearamgptfoundation.aramgpt",
+    "productName": "AramGPT",
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Network"
+    },
+    "win": {
+      "target": ["nsis"]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    }
   }
 }
 
