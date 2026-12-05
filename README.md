@@ -1,2 +1,2 @@
-# AramGPT-App
+# AramGPT App
 An app for AramGPT
