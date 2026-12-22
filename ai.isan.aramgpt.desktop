@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=AramGPT
+Comment=An app for AramGPT
+Exec=aramgpt %U
+Icon=ai.isan.aramgpt
+Terminal=false
+Type=Application
+Categories=Network;Chat;
+StartupNotify=true
+StartupWMClass=AramGPT

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>ai.isan.aramgpt</id>
+  <name>AramGPT</name>
+  <summary>An app for AramGPT</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="com.thearamgptfoundation">
+    <name>The AramGPT Foundation</name>
+  </developer>
+  <description>
+    <p>AramGPT is a desktop app that opens AramGPT in a focused Electron window.</p>
+    <p>This Flatpak packages the app for Linux and loads the AramGPT web interface.</p>
+  </description>
+  <launchable type="desktop-id">ai.isan.aramgpt.desktop</launchable>
+  <url type="homepage">https://aramgpt.is-an.ai</url>
+  <url type="bugtracker">https://github.com/The-AramGPT-Foundation/AramGPT-App/issues</url>
+  <url type="vcs-browser">https://github.com/The-AramGPT-Foundation/AramGPT-App</url>
+  <categories>
+    <category>Network</category>
+    <category>Chat</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-04"/>
+  </releases>
+</component>
